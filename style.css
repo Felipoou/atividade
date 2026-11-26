@@ -1,0 +1,100 @@
+.info{
+   width: 100%;
+   max-width: 780px;
+   font-size: 1.2rem;
+   border: 5px solid #000000;
+   
+}
+.avatar {
+    text-align: center;
+    margin-bottom: 20px;
+   
+     border-radius: 75%;
+     object-fit: cover;
+}
+.habilidades {
+    font-size: 1.2rem;
+    border-radius: 8px;
+    background-color: rgba(14, 94, 214, 0.575);
+    border: 1px solid #000000;
+}
+.titulo-habilidades{
+    font-size: 1.2rem;
+   font-style: calibri;
+}
+.bio{
+    font-size: 1.2rem;
+  
+}
+.user{
+   
+     width: 200px;             
+  height: 200px;
+  border-radius: 50%;        
+  object-fit: cover;         
+  border: 3px solid #1f2937;
+  display: block;
+  margin: 0 auto 8px;
+}
+.perfil{
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+.perfil2{
+    font-size: 2rem;
+color: #000000;
+
+
+}
+.bio{
+    border-radius: 8px;
+  background-color: rgba(14, 94, 214, 0.575);
+  border: 1px solid #000000;
+}
+
+.item{
+    font-size: 1.2rem;
+    border-radius: 8px;
+    background-color: rgba(14, 94, 214, 0.575);
+    border: 1px solid #000000;
+}
+.item2{
+    font-size: 1.2rem;
+    border-radius: 8px;
+    background-color: rgba(14, 94, 214, 0.575);
+    border: 1px solid #000000;
+}
+.jk2{
+    font-size: 1.2rem;
+}
+
+.jk8{
+    margin-right:100%;
+    font-size: 1.5rem;
+}
+
+.contatos{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0f2192d5;
+    color: #bdbbbb;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    align-items: center;
+    font-size: 2.0rem;
+    
+}
+.contatos:hover{
+    background-color: #1a6de8bc;
+
+}
+.contatos:active{
+    background-color: #1a6de8bc;
+    transform: translateY(2px);
+}
